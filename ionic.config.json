@@ -1,0 +1,7 @@
+{
+  "name": "Analyze-Facial-Expressions-Angular",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
